@@ -1,0 +1,4 @@
+'CanonicalQuantile.quantile_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalQuantile.quantile_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalQuantile.quantile_joint_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalQuantile.quantile_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]

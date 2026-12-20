@@ -1,0 +1,15 @@
+work/V5LocalModules/AdversarialChecks.lean:69:57: warning: This simp argument is unused:
+  ← Complex.ofReal_div
+
+Hint: Omit it from the simp argument list.
+  simp [u, ← Complex.ofReal_pow, ← Complex.ofReal_mul,̵ ̵←̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AdversarialChecks.entire_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdversarialChecks.pairD_eq_W2sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdversarialChecks.angularD_eq_W2sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdversarialChecks.squares_all_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdversarialChecks.oddH_boundary_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdversarialChecks.ordinary_circle_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

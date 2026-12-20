@@ -1,0 +1,2 @@
+'UniversalTargets.profile_target_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalTargets.universal_target_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

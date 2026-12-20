@@ -1,0 +1,18 @@
+work/V5LocalModules/Existence.lean:21:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+work/V5LocalModules/Existence.lean:26:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetExistence.normalizedR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.normalizedI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qR_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qI_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.normalizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qR_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qI_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qR_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qI_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qI_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qR_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetExistence.qI_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

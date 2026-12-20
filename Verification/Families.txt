@@ -1,0 +1,4 @@
+'PlanarFamilies.real_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFamilies.imaginary_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFamilies.real_family_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarFamilies.imaginary_family_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

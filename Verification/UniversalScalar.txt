@@ -1,0 +1,2 @@
+'UniversalScalar.profile_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalScalar.kernel_classification' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CanonicalSeparation.cf_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalSeparation.ae_projections_determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalSeparation.ae_quantiles_determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalSeparation.squared_difference_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalSeparation.slicedCost_zero_determines' depends on axioms: [propext, Classical.choice, Quot.sound]

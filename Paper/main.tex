@@ -1,0 +1,160 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\SW}{SW}
+\title{The Continuous Circle Identity and\\Classification of Single-Evaluation Targets}
+\author{Ali Reza Motavalli}
+\date{21 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $F_\mu$ be the exponential generating function of the expected
+semiperimeters of convex hulls of independent samples from a planar
+probability law $\mu$. We classify every nontrivial probability target
+for which one complex evaluation of this generating function recovers
+the sliced quadratic transport cross term for every source.
+The admissible arguments are nonzero real numbers and purely imaginary
+numbers of modulus at most $\pi$, excluding zero. Each argument gives
+a unique rotation-invariant target up to scale, with an explicit
+hyperbolic-sine projected quantile and disk density in the interior of
+the parameter range. The extremal imaginary arguments give the uniform
+circle, for which $2iF_\sigma(i\pi)=\pi^2$. Its deficit for sources of
+unit second moment is exactly a squared sliced Wasserstein distance
+after normalisation. An orthogonal expansion gives a nonnegative
+decomposition of the deficit. Lean 4.28.0 verifies the universal equivalence for actual planar
+probability measures, the transport coupling infimum, the exact
+expected ordinary boundary-semiperimeter series, the planar target
+construction and uniqueness, the smooth-source restriction, and the
+odd-frequency energy decomposition. The final geometric bridge is
+now also kernel-checked: every noncollinear finite hull possesses an
+ordered strict supporting boundary cycle, whose edges form its
+topological frontier. The ordinary edge-length and intrinsic-volume
+semiperimeters agree for every nonempty finite sample.
+\end{abstract}
+
+\noindent\textit{2020 Mathematics Subject Classification.} Primary 60D05, 49Q22. Secondary 52A22, 42A16, 15A69.
+
+\smallskip\noindent\textit{Key words and phrases.} Random convex hull, sliced Wasserstein distance, circle, quantile, generating function, arithmetic tensor geometry.
+
+\tableofcontents
+
+\section{Introduction}
+
+Choose points independently and uniformly on the unit circle. Let
+$a_m$ be half the expected perimeter of the hull of the first $m$
+points, counting a segment twice in the perimeter. Our starting point is
+\begin{equation}\label{circle}
+ \boxed{\displaystyle 2i\sum_{m=2}^{\infty}a_m\frac{(i\pi)^m}{m!}=\pi^2.}
+\end{equation}
+The right side is the square of the semiperimeter of the circle.
+The more informative question is what the left side measures when the
+sampling law changes. We give an exact answer and use it to explain
+why the argument $i\pi$ is forced.
+
+\subsection{The geometric quantity}
+For a finite planar set $A$ write $c(A)$ for half its convex hull
+perimeter, with $c(\varnothing)=c(\{x\})=0$ and $c(\{x,y\})=|x-y|$.
+For independent $X_j$ of common law $\mu$ put
+\[
+ a_m(\mu)=\mathbb E\,c(\{X_1,\ldots,X_m\}),\qquad
+ F_\mu(z)=\sum_{m=2}^\infty a_m(\mu)\frac{z^m}{m!}.
+\]
+The triangle inequality applied to successive hull edges gives
+$c(\{X_1,\ldots,X_m\})\le\sum_{j=1}^m|X_j|$.
+Thus a finite first moment suffices for $F_\mu$ to be entire.
+
+In OpenAI's arithmetic tensor geometry \cite{OpenAI}, a shared
+index with $r$ values at the sites of $A$ contributes $c(A)\log_2 r$
+to the planar asymptotic lower bound. A binary index contributes
+exactly the statistic used here. We study its expectation for finite
+samples of every size. The proofs use the geometry of that statistic
+and require no arithmetic comparison theorem or infinite tensor.
+
+\subsection{Main results and antecedents}
+Write $\sigma$ for uniform probability on the unit circle,
+$M_\mu=\int |x|^2\,d\mu(x)$ and $\SW_2$ for the sliced Wasserstein
+distance with uniform probability on directions. For $M_\mu=1$,
+Theorem~\ref{projection} gives
+\begin{equation}\label{deficit}
+ \boxed{\displaystyle \pi^2-2iF_\mu(i\pi)=\pi^2\SW_2^2(\mu,\sigma).}
+\end{equation}
+Consequently \eqref{circle} characterises $\sigma$ among all such
+laws. Theorem~\ref{unique} characterises the argument and multiplier
+when the formula must hold for every source. Theorem~\ref{targets}
+classifies the possible targets when the circle is allowed to vary.
+
+Kabluchko, Temesvari and Thäle \cite[Corollary~3.12]{KTT} give the
+coefficient integral used in Section~2, after a change of variables.
+Siegrist \cite{Sine} records the real transform of the sine distribution.
+Equation~\eqref{circle} is a short consequence of this earlier mathematics.
+The transport problem asks what survives for arbitrary sampling laws.
+
+Molchanov and Turin \cite[Example~6.7]{MT} relate expected random
+hulls to maxima of projections. Papadatos \cite[Section~4]{Pap} studies
+expected ranges. Amir and Dym \cite[Definition~3.1]{AD} take cosine
+coefficients of projected quantiles. Our question connects these
+operations by asking when one value of the expected hull series gives
+an entire transport cross term.
+
+\section{The Continuous Circle Identity}
+
+\begin{theorem}\label{evaluation}
+For uniform probability $\sigma$ on the unit circle and every
+$z\in\mathbb C$,
+\begin{equation}\label{transform}
+ F_\sigma(z)=z^2\int_0^1 e^{zu}\sin(\pi u)\,du,\qquad
+ (z^2+\pi^2)F_\sigma(z)=\pi z^2(1+e^z).
+\end{equation}
+At the exceptional argument $i\pi$ one has \eqref{circle}. Every
+higher positive odd multiple of $i\pi$ is a zero of $F_\sigma$.
+\end{theorem}
+
+\begin{proof}
+Fix $m\ge2$. From one labelled sample point, measure the clockwise
+gap $G$ to its next neighbour in turns. Conditionally on that point
+the other $m-1$ angles are independent uniforms relative to it.
+Thus $\Pr(G>t)=(1-t)^{m-1}$ for $0\le t\le1$. Each labelled point
+contributes $\sin(\pi G)$ to the semiperimeter. The two-point case
+counts both orientations of the same chord. Taking expectations and
+putting $u=1-t$ gives
+\begin{equation}\label{coefficient}
+ a_m(\sigma)=m(m-1)\int_0^1 u^{m-2}\sin(\pi u)\,du .
+\end{equation}
+In \cite{KTT} substitute $u=1/2+h/\pi$ in the perimeter formula
+and divide by two to obtain the same expression.
+
+Set $n=m-2$. The exponential series converges absolutely and uniformly
+on the integration interval for fixed $z$, so summing \eqref{coefficient}
+gives the first identity in \eqref{transform}. Put
+$J(w)=\int_0^1 e^{wu}\,du$. Then $J(0)=1$ and $wJ(w)=e^w-1$ everywhere.
+Euler's sine formula gives
+\begin{equation}\label{shift}
+ 2iF_\sigma(z)=z^2\bigl(J(z+i\pi)-J(z-i\pi)\bigr).
+\end{equation}
+Multiplication by $(z-i\pi)(z+i\pi)$ gives the second identity in
+\eqref{transform}. At $z=i\pi$ the two integrals in \eqref{shift}
+are $J(2i\pi)=0$ and $J(0)=1$. Hence the value is
+$(-\pi^2)(0-1)=\pi^2$. At every higher positive odd multiple both
+integrals vanish.
+\end{proof}
+
+The exceptional value has a simple explanation. Multiplication by
+$e^{i\pi u}$ turns the sine into the difference between a full
+oscillation and a constant, divided by $2i$. Only the constant
+survives integration. In terms of a random variable $U$ of density
+$(\pi/2)\sin(\pi u)$ on $(0,1)$, the same transform reads
+$F_\sigma(z)=(2z^2/\pi)\mathbb E e^{zU}$.
+
+\input{projections}
+\input{targets}
+\input{verification}
+\input{references}
+\end{document}

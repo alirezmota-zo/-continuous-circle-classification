@@ -1,0 +1,3 @@
+'FullClassification.sliced_eq_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullClassification.theorem_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullClassification.theorem_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'CircleEGF.circle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.unique_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.entire_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.price_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.circle_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEGF.continuous_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

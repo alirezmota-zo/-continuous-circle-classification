@@ -1,0 +1,127 @@
+\section{The Exact Transport Deficit}
+
+For a unit vector $\theta$, let $\mu_\theta$ be the law of
+$\langle X,\theta\rangle$ for $X\sim\mu$. Its increasing quantile
+is $Q_{\mu,\theta}(u)=\inf\{t:\mu_\theta((-\infty,t])\ge u\}$
+for $0<u<1$. We use the angular average
+\[
+ \bar Q_\mu(u)=\int Q_{\mu,\theta}(u)\,d\sigma(\theta).
+\]
+All quantile identities are understood almost everywhere. Measurability
+follows by using rational thresholds in the infimum. With finite second
+moments the monotone coupling formula on the line gives \cite{Peyre}
+\begin{equation}\label{SW}
+ \SW_2^2(\mu,\nu)=
+ \int\!\int_0^1\bigl(Q_{\mu,\theta}(u)-Q_{\nu,\theta}(u)\bigr)^2
+ \,du\,d\sigma(\theta).
+\end{equation}
+The squared norm of the first quantile in this integral is $M_\mu/2$,
+since the mean of $\langle x,\theta\rangle^2$ over directions is
+$|x|^2/2$. In particular $\bar Q_\mu$ lies in $L^2(0,1)$.
+If \eqref{SW} vanishes, the projections agree for almost every
+direction. Their characteristic functions then agree on a dense
+union of lines and hence everywhere by continuity. This proves
+$\mu=\nu$.
+
+\begin{lemma}\label{hull}
+For every planar law with finite first moment and every complex $z$,
+\begin{equation}\label{quantile}
+ F_\mu(z)=\frac{\pi z}{2}\int_0^1\bar Q_\mu(u)
+ \bigl(e^{zu}-e^{z(1-u)}\bigr)\,du.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The total variation of a projected hull circuit is twice its projected
+range. An edge of length $\ell$ has mean projected length $2\ell/\pi$.
+Thus $c$ equals $\pi/2$ times the mean projected range, with a segment
+traversed once in each direction. For fixed $\theta$ a projected
+sample is obtained by applying $Q_{\mu,\theta}$ to independent uniforms.
+The largest and smallest uniforms among $m$ have densities $mu^{m-1}$
+and $m(1-u)^{m-1}$ respectively. This construction includes projections
+with atoms. Subtracting the two expectations gives
+\[
+ a_m(\mu)=\frac{\pi m}{2}\int_0^1\bar Q_\mu(u)
+ \bigl(u^{m-1}-(1-u)^{m-1}\bigr)\,du.
+\]
+The formula gives zero at $m=1$. The integrated sum of the absolute
+bounds after weighting by $z^m/m!$ is at most
+$\pi |z|e^{|z|}\mathbb E|X|$. Termwise summation proves \eqref{quantile}.
+\end{proof}
+
+\begin{theorem}[Exact deficit]\label{projection}
+For every planar law $\mu$ with finite second moment,
+\begin{equation}\label{general}
+ \boxed{\displaystyle \SW_2^2(\mu,\sigma)+\frac{2i}{\pi^2}F_\mu(i\pi)
+ =\frac{M_\mu+1}{2}.}
+\end{equation}
+In particular \eqref{deficit} holds when $M_\mu=1$, and the
+left side of \eqref{deficit} then vanishes precisely for $\mu=\sigma$.
+\end{theorem}
+
+\begin{proof}
+All projections of $\sigma$ have quantile $q(u)=-\cos(\pi u)$,
+as is seen by measuring the arc where the first coordinate is at most
+a given value. In \eqref{quantile} the exponential difference at $i\pi$
+is $2\cos(\pi u)$. Consequently
+\[
+ \frac{2i}{\pi^2}F_\mu(i\pi)=2\int_0^1\bar Q_\mu(u)q(u)\,du .
+\]
+This is precisely the cross term subtracted in \eqref{SW}.
+The two squared norms are $M_\mu/2$ and $1/2$, which proves the result.
+\end{proof}
+
+\section{Uniqueness of the Half-Turn}
+
+Consider a formula with a single complex evaluation and a fixed complex
+multiplier $b$. The equality is in $\mathbb C$ throughout. Taking the
+real part would change the question.
+
+\begin{theorem}\label{unique}
+The identity
+\begin{equation}\label{one}
+ bF_\mu(z)=\frac{M_\mu+1}{2}-\SW_2^2(\mu,\sigma)
+\end{equation}
+holds for every planar probability law of finite second moment if and
+only if
+\[
+ \boxed{\displaystyle (z,b)=(i\pi,2i/\pi^2)\quad\hbox{or}\quad
+ (z,b)=(-i\pi,-2i/\pi^2).}
+\]
+The same conclusion holds if one tests only centred laws of unit
+second moment with smooth positive densities.
+\end{theorem}
+
+\begin{proof}
+Let $\mu_p=(1-p)\delta_0+p\delta_e$ for a unit vector $e$ and
+$0<p<1$. A sample has price one exactly when both sites occur. Thus
+\begin{equation}\label{kernel}
+ F_{\mu_p}(z)=K_z(p)=1+e^z-e^{zp}-e^{z(1-p)}.
+\end{equation}
+At $i\pi$ this is $-2i\sin(\pi p)$. By \eqref{general}, condition
+\eqref{one} forces $cK_z(p)=\sin(\pi p)$ with $c=\pi^2 b/4$.
+For the restricted tests, let $X\sim\mu_p$ and take an independent
+standard planar Gaussian $G$. Centre $X+\varepsilon G$ and scale to
+unit second moment. Translation leaves $F$ unchanged and dilation
+multiplies both evaluations by the same factor. Applying \eqref{one}
+and \eqref{general} therefore equates the two scaled evaluations for the
+unstandardised law as well. Let $\varepsilon$ decrease to zero.
+For each sample size the hull price converges by the projected range
+formula, and for $0<\varepsilon\le1$ it is bounded by
+$\sum_j(|X_j|+|G_j|)$. Its expectation grows at most linearly in
+sample size, so dominated convergence applies to both series.
+
+Write $g=cK_z$. Differentiating twice gives
+\[
+ g''=z^2\bigl(g-c(1+e^z)\bigr),\qquad g''=-\pi^2 g .
+\]
+Subtract the equalities at $p=1/2$ and $p=1/6$. The constant term
+cancels and $g(1/2)-g(1/6)=1/2$, so $z^2=-\pi^2$.
+At the two possible arguments the value at $1/2$ fixes
+$c=i/2$ or $-i/2$ respectively. Conversely \eqref{general} proves
+the first case, and conjugation proves the second since the
+coefficients are real.
+\end{proof}
+
+The restriction to a universal formula matters. At one fixed law a
+change in the multiplier can absorb any argument giving a nonzero value.

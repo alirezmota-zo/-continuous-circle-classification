@@ -1,0 +1,7 @@
+'SupportingNeighbor.cycle_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportingNeighbor.local_min_support_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportingNeighbor.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportingNeighbor.outgoing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportingNeighbor.incoming_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportingNeighbor.no_reverse_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportingNeighbor.successor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

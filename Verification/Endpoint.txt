@@ -1,0 +1,7 @@
+'CircleEndpoint.circle_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEndpoint.circle_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEndpoint.circle_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEndpoint.uniform_profile_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEndpoint.circle_endpoint_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEndpoint.endpoint_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleEndpoint.endpoint_negative_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

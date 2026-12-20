@@ -1,0 +1,21 @@
+work/V5LocalModules/Targets.lean:25:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+work/V5LocalModules/Targets.lean:30:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetKernel.rational_improper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.rational_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+work/V5LocalModules/Targets.lean:223:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetKernel.extract_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.exp_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.uniqueness_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.monotone_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.multiplier_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.real_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.cosine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.density_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetKernel.quantile_ode' depends on axioms: [propext, Classical.choice, Quot.sound]

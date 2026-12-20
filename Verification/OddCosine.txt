@@ -1,0 +1,29 @@
+work/V5Parseval.lean:66:7: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+work/V5Parseval.lean:98:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+work/V5Parseval.lean:98:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+work/V5Parseval.lean:183:8: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/V5Parseval.lean:183:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+work/V5Parseval.lean:183:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'OddCosine.reflected_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCosine.circle_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCosine.circle_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCosine.circle_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCosine.cosine_parseval_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCosine.coeff_even_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCosine.odd_cosine_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]

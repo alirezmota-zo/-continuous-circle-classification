@@ -1,0 +1,25 @@
+work/V5LocalModules/Gaussian.lean:72:26: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵d̵e̵n̵s̵i̵t̵y̵M̵i̵x̵]̵[̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲d̲e̲n̲s̲i̲t̲y̲M̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/V5LocalModules/Gaussian.lean:72:40: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵d̵e̵n̵s̵i̵t̵y̵M̵i̵x̵]̵[̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲d̲e̲n̲s̲i̲t̲y̲M̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GaussianApprox.standardized_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianApprox.standardized_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianApprox.standardized_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianApprox.standardized_smooth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianApprox.standardized_sq_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+work/V5LocalModules/Gaussian.lean:337:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'GaussianApprox.raw_eq_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianApprox.standardized_eq_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianApprox.standardized_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

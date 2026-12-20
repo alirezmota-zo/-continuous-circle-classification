@@ -1,0 +1,4 @@
+work/V5LocalModules/EvalContinuity.lean:82:13: warning: `MeasureTheory.measureReal_univ_eq_one` has been deprecated: Use `MeasureTheory.probReal_univ` instead
+'EvalContinuity.eval_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvalContinuity.L1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvalContinuity.evaluation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

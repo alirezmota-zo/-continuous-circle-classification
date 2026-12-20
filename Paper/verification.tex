@@ -1,0 +1,171 @@
+\section{Scope of the Lean Verification}
+
+The version 7 archive contains locally compiled Lean 4.28.0 source
+modules with Mathlib pinned to commit
+8f9d9cff6bd728b17a24e163c9402775d9e6a365.
+The local compiler checks the actual definitions and proofs, not
+numerical approximations. The archive contains the compiler output
+and an umbrella file CheckAll.lean auditing the principal declarations.
+The three standard axioms present in the audits are propositional
+extensionality, classical choice and quotient soundness. There are
+no additional assumed classification, transport or smoothing axioms.
+
+\subsection{Geometric interpretation}
+
+In HullGeometry.lean, the projection of an actual finite convex hull
+equals the interval of its sample projection extrema. The formal
+semiperimeter is the intrinsic-volume definition: $\pi/2$ times the
+mean projected width. This includes the point and segment conventions.
+ConvexSweep.lean proves twice-width variation for a strictly turning
+supporting cycle in almost every direction. StrictCauchy.lean integrates
+this result to prove equality of its half Euclidean edge-length sum
+and the formal semiperimeter for a sample with that same hull.
+ExtremeFinite.lean constructs a minimal finite generating set and
+strict supporting functionals. SupportingNeighbor.lean constructs
+an injective supporting successor with strict turns, and
+FiniteCycle.lean extracts an ordered finite periodic cycle.
+CycleHull.lean proves that its supporting halfplanes characterize
+the hull and FiniteHull.lean proves existence of a cycle containing
+exactly the minimal generators for every noncollinear finite hull.
+The minimal generator set is unique. CycleFrontier.lean identifies
+the topological frontier with supporting faces; BoundaryFrontier.lean
+identifies these faces with the actual Euclidean edge segments.
+CycleEdges.lean proves that distinct supporting edges meet only at
+common endpoints. CollinearHull.lean handles arbitrary collinear
+samples, repeated points and singletons. BoundarySeries.lean proves
+existence and uniqueness of the ordinary semiperimeter, equality
+to the intrinsic-volume definition for every finite sample,
+measurability, and equality of the actual expected boundary-length
+generating series. No polygon representation is assumed.
+
+\subsection{Expected hull series and actual optimal coupling}
+
+OrderStatistics.lean proves independent extrema laws with atoms
+allowed. HullSeries.lean constructs the product law of the planar
+sample, its projected law and actual expected intrinsic semiperimeter.
+The declaration hull\_hasSum proves the convergent exponential
+generating series and F\_eq identifies it with the angular-quantile
+integral in Lemma~\ref{hull} for finite-second-moment sources. HullSeriesFirst.lean proves the full first-moment version of Lemma~\ref{hull}, with no second-moment assumption.
+
+Optimal.lean defines the quadratic transport infimum over all
+couplings, and constructs the common-uniform monotone coupling.
+The layer-cake argument gives its global optimality by integrating
+cross-threshold probabilities. The declaration quantile\_cost
+identifies the infimum with the exact squared quantile distance.
+FullClassification.lean then proves sliced\_eq\_cost, identifying
+the integral of the actual one-dimensional transport infima with
+the canonical quantile expression.
+PaperResults.lean verifies the circle coefficient, all-argument
+circle transform, exact half-turn identity and transport deficit
+for these actual definitions.
+
+\subsection{The complete universal equivalence}
+
+The declaration theorem\_5\_1 in BoundarySeries.lean proves both
+directions for every nontrivial Borel planar probability target of
+finite second moment. Its universal quantifier ranges over all actual
+planar probability source measures of finite second moment.
+The source side is the expected ordinary boundary-semiperimeter series
+and the sliced quadratic transport infimum, not a postulated scalar
+evaluation or a presumed kernel equality. UniversalEquivalence.lean
+derives radiality via rotation and characteristic-function separation,
+then derives the exact two-point kernel, admissible frequencies and
+normalised analytic quantile. The reverse implication holds for
+all sources without additional hypotheses.
+
+UniversalExistence.lean proves existence and uniqueness of the actual
+radial probability law for every positive scale and every admissible
+frequency, including both circular endpoints. Planar.lean performs
+the complete singular chord integral, the Borel pushforward and
+probability and moment checks for the explicit disk density.
+ExplicitTargets.lean identifies the resulting law with that density
+for the positive real and positive interior imaginary frequencies;
+the sign symmetry of the profiles is verified separately.
+ProfileUniqueness.lean proves that the target fixes the scale and
+the squared frequency. LimitConvergence.lean verifies pointwise
+convergence of the explicit profiles and densities towards the
+zero-frequency disk.
+
+\subsection{Smooth-source uniqueness and energy}
+
+Gaussian.lean constructs the two-point Gaussian perturbations and
+their standardisations, including strictly positive smooth densities,
+centering, unit second moment and finite second moments.
+SmoothCoupling.lean and EvalContinuity.lean prove the quantitative
+coupling and evaluation convergence. SmoothPaper.lean proves
+both versions of Theorem~\ref{unique} for the actual expected
+hull series and the sliced optimal transport cost, including the
+restriction to smooth centred unit-moment source laws.
+
+OddCosine.lean proves the complete odd-cosine Parseval expansion;
+AngularParseval.lean verifies the joint angular quantile averaging,
+the precise integration order in the angular dispersion, the energy
+identity, the equivalence of zero dispersion and radiality, and the
+evaluation of each harmonic at its imaginary frequency.
+The sum-of-squares identity is transferred to the actual sliced
+optimal cost in PaperResults.lean and AdversarialChecks.lean; the latter states the unrestricted formula without the redundant unit-moment hypothesis and identifies angular dispersion directly with the actual transport infimum. AdversarialChecks.lean also proves the entire differentiability of the ordinary hull series for every finite-first-moment source. DiskParseval.lean proves the
+linear-profile disk example and the odd fourth-power sum, and
+AngularParseval.lean also checks the scaled circular example.
+
+\subsection{Verification status}
+
+The previously outstanding finite-hull representation is now
+kernel-checked, including the exact topological frontier and the
+ordinary semiperimeter identity. BoundarySeries.theorem\_5\_1
+states and proves the full universal equivalence directly for the
+ordinary boundary-semiperimeter generating series; its target
+existence and uniqueness, circle identity and deficit, and
+all-source and smooth-source tests are also checked in this
+formulation. The remaining measure-theoretic and energy results are
+carried over from their checked intrinsic-volume formulation by
+the exact equality of the two semiperimeters.
+All identified proof obligations in the register are discharged.
+The source-only version 6 archive was unpacked into a new project and
+built with Lake, using verified pinned local dependency checkouts
+and their caches. The direct network clone failed at DNS resolution;
+thus a fresh network download is not claimed. AllDeclarationsAudit.lean
+checks every project theorem and definition, not merely a selected
+list: the transitive axiom union contains only the three standard
+axioms named above. The supplemental version 7 checks also compile.
+Historical priority remains unverified.
+
+\section{Relation to the Literature}
+
+The random cyclic perimeter coefficient in \eqref{coefficient}
+is classical \cite{KTT}; the sine-distribution moment generating
+function \cite{Sine} also gives the scalar transform directly.
+Expected support functions and expected ranges appear in
+\cite{MT,Pap,MCR}. Recent Fourier sliced-Wasserstein embeddings use
+cosine coefficients of projected quantiles \cite{AD}.
+The circular copula with uniform projections \cite{PW} is the
+excluded zero-frequency limiting disk. Two further exact antecedents
+are relevant. For real $z>0$, define the exponential spectral risk
+functional $S_z(Q)=z\int_0^1 Q(u)e^{zu}du/(e^z-1)$ from
+\cite{DC}. Antisymmetry of the angular mean quantile gives
+$F_\mu(z)=\pi(e^z-1)S_z(\bar Q_\mu)$. Hence the real transform
+is a geometric normalization of that earlier quantile functional.
+
+The interior disk density is also a known distributional family
+in transformed coordinates. Put $\xi=z^2L^2/C=\sinh^2(z/2)$ and
+$U=X^2/L^2$, $V=Y^2/L^2$. By the four inverse branches of squaring,
+their density on $u,v>0$, $u+v<1$ is proportional to
+\[
+ \frac{1}{\sqrt{uv(1-u-v)}(1+\xi(u+v))}.
+\]
+This is exactly the bivariate Gauss hypergeometric law of
+\cite{NBG}, with the three Dirichlet parameters all $1/2$,
+exponent $1$ and both tilt parameters equal to $\xi$.
+Their marginal formula yields the projected density after restoring
+the uniform coordinate signs. Thus neither the interior distribution
+family nor its marginal formula is claimed as new. The proposed
+contribution is the universal single-evaluation classification of
+Theorem~\ref{targets}, including the necessary and sufficient
+frequency restriction, not priority for the constituent objects.
+
+Additional searches of indexed web material and arXiv used the
+joint concepts of hull generating functions, sliced transport,
+hyperbolic-sine quantiles and radial projections. No exact
+earlier classification was identified in the material inspected.
+Direct MathSciNet, zbMATH, Google Scholar and bibliographic API searches were inaccessible through the retrieval interface. Historical priority
+therefore remains unverified. The supplementary literature note
+records the scope and closest precedents.

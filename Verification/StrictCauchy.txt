@@ -1,0 +1,3 @@
+'StrictCauchy.periodic_vertex_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictCauchy.projectedWidth_of_same_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictCauchy.exact_semiperimeter_of_strict_convex_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

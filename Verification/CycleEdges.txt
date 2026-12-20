@@ -1,0 +1,5 @@
+'CycleEdges.supporting_edge_subset_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleEdges.det_segment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleEdges.strict_supporting_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleEdges.endpoint_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleEdges.supporting_edges_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]

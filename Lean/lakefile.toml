@@ -1,0 +1,182 @@
+name = "continuous_circle"
+version = "7.0.0"
+defaultTargets = ["AllDeclarationsAudit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "Affine"
+
+[[lean_lib]]
+name = "AngularMoments"
+
+[[lean_lib]]
+name = "AngularParseval"
+
+[[lean_lib]]
+name = "CanonicalQuantile"
+
+[[lean_lib]]
+name = "CanonicalSeparation"
+
+[[lean_lib]]
+name = "CheckAll"
+
+[[lean_lib]]
+name = "Circle"
+
+[[lean_lib]]
+name = "CircleCoefficient"
+
+[[lean_lib]]
+name = "CircleTransport"
+
+[[lean_lib]]
+name = "ConvexSweep"
+
+[[lean_lib]]
+name = "DiskParseval"
+
+[[lean_lib]]
+name = "Endpoint"
+
+[[lean_lib]]
+name = "EvalContinuity"
+
+[[lean_lib]]
+name = "Existence"
+
+[[lean_lib]]
+name = "ExplicitTargets"
+
+[[lean_lib]]
+name = "Families"
+
+[[lean_lib]]
+name = "FullClassification"
+
+[[lean_lib]]
+name = "Gaussian"
+
+[[lean_lib]]
+name = "HullGeometry"
+
+[[lean_lib]]
+name = "HullSeries"
+
+[[lean_lib]]
+name = "HullSeriesFirst"
+
+[[lean_lib]]
+name = "LimitConvergence"
+
+[[lean_lib]]
+name = "LimitDisk"
+
+[[lean_lib]]
+name = "OddCosine"
+
+[[lean_lib]]
+name = "Optimal"
+
+[[lean_lib]]
+name = "OrderStatistics"
+
+[[lean_lib]]
+name = "PaperResults"
+
+[[lean_lib]]
+name = "Planar"
+
+[[lean_lib]]
+name = "ProfileSeries"
+
+[[lean_lib]]
+name = "ProfileUniqueness"
+
+[[lean_lib]]
+name = "QuantileBridge"
+
+[[lean_lib]]
+name = "QuantileSymmetry"
+
+[[lean_lib]]
+name = "QuantileVariance"
+
+[[lean_lib]]
+name = "SmoothClassification"
+
+[[lean_lib]]
+name = "SmoothCoupling"
+
+[[lean_lib]]
+name = "SmoothFinal"
+
+[[lean_lib]]
+name = "SmoothPaper"
+
+[[lean_lib]]
+name = "SmoothReduction"
+
+[[lean_lib]]
+name = "StrictCauchy"
+
+[[lean_lib]]
+name = "Targets"
+
+[[lean_lib]]
+name = "TwoPoint"
+
+[[lean_lib]]
+name = "UniversalCore"
+
+[[lean_lib]]
+name = "UniversalEquivalence"
+
+[[lean_lib]]
+name = "UniversalExistence"
+
+[[lean_lib]]
+name = "UniversalScalar"
+
+[[lean_lib]]
+name = "UniversalTargets"
+
+[[lean_lib]]
+name = "ExtremeFinite"
+
+[[lean_lib]]
+name = "SupportingNeighbor"
+
+[[lean_lib]]
+name = "CycleEdges"
+
+[[lean_lib]]
+name = "FiniteCycle"
+
+[[lean_lib]]
+name = "CycleHull"
+
+[[lean_lib]]
+name = "CycleFrontier"
+
+[[lean_lib]]
+name = "CollinearHull"
+
+[[lean_lib]]
+name = "FiniteHull"
+
+[[lean_lib]]
+name = "BoundaryFrontier"
+
+[[lean_lib]]
+name = "BoundarySeries"
+
+[[lean_lib]]
+name = "AdversarialChecks"
+
+[[lean_lib]]
+name = "AllDeclarationsAudit"

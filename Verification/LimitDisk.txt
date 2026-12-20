@@ -1,0 +1,3 @@
+'LimitDisk.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitDisk.projected_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitDisk.probability' depends on axioms: [propext, Classical.choice, Quot.sound]

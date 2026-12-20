@@ -1,0 +1,12 @@
+m = 2..80, max component residual 2.008390E-80, series tail bound 2.094463E-80
+z =                  1.25   hull/quantile cross-term discrepancy 4.441e-16
+    five disk chords, largest marginal discrepancy 5.551e-17
+z =                  -2.2   hull/quantile cross-term discrepancy 1.332e-15
+    five disk chords, largest marginal discrepancy 5.551e-17
+z =                  1.4j   hull/quantile cross-term discrepancy 4.003e-16
+    five disk chords, largest marginal discrepancy 5.551e-17
+z =             (-0-2.7j)   hull/quantile cross-term discrepancy 1.570e-15
+    five disk chords, largest marginal discrepancy 9.992e-16
+z =    3.141592653589793j   hull/quantile cross-term discrepancy 4.807e-16
+z = (-0-3.141592653589793j)   hull/quantile cross-term discrepancy 4.807e-16
+All comparisons passed.

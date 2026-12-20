@@ -1,0 +1,8 @@
+'QuantileOptimal.sync_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.sync_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.sync_crossR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.layer_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.cost_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.sync_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.W2sq_eq_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileOptimal.quantile_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+work/V5LocalModules/ProfileSeries.lean:27:119: warning: This simp argument is unused:
+  abs_of_nonneg (show 0 ≤ (n.factorial : ℝ) by positivity)
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵o̵r̵m̵_̵m̵u̵l̵,̵n̵o̵r̵m̵_̵d̵i̵v̵,̵n̵o̵r̵m̵_̵p̵o̵w̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵r̵e̵a̵l̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵s̵h̵o̵w̵ ̵0̵ ̵≤̵ ̵(̵n̵.̵f̵a̵c̵t̵o̵r̵i̵a̵l̵:̵ℝ̵)̵ ̵b̵y̵ ̵p̵o̵s̵i̵t̵i̵v̵i̵t̵y̵)̵]̵[̲n̲o̲r̲m̲_̲m̲u̲l̲,̲ ̲n̲o̲r̲m̲_̲d̲i̲v̲,̲ ̲n̲o̲r̲m̲_̲p̲o̲w̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲r̲e̲a̲l̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲n̲a̲t̲C̲a̲s̲t̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+work/V5LocalModules/ProfileSeries.lean:30:16: warning: This simp argument is unused:
+  Set.uIoc_of_le (by norm_num : (0 : ℝ) ≤ 1)
+
+Hint: Omit it from the simp argument list.
+  simp [̵S̵e̵t̵.̵u̵I̵o̵c̵_̵o̵f̵_̵l̵e̵ ̵(̵b̵y̵ ̵n̵o̵r̵m̵_̵n̵u̵m̵ ̵:̵ ̵(̵0̵:̵ℝ̵)̵ ̵≤̵ ̵1̵)̵]̵ ̵at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ProfileSeries.exp_integral_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProfileSeries.profile_series' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,185 @@
+\section{Which Targets Admit One Evaluation?}
+
+Replace the circle by an unknown target $\nu$. Write
+\[
+ B(\mu,\nu)=\frac{M_\mu+M_\nu}{2}-\SW_2^2(\mu,\nu).
+\]
+We now classify all formulas $B(\mu,\nu)=bF_\mu(z)$ valid for every
+source. We exclude the trivial target $\delta_0$, for which $B$ is
+identically zero.
+
+\begin{theorem}[Classification of targets]\label{targets}
+Let $\nu\ne\delta_0$ be a planar probability law with finite second
+moment. For fixed $z,b\in\mathbb C$, the identity
+\begin{equation}\label{universal}
+ B(\mu,\nu)=bF_\mu(z)
+\end{equation}
+holds for every planar law $\mu$ of finite second moment if and only
+if the following conditions hold. The argument $z$ is real and
+nonzero, or $z=it$ with $0<|t|\le\pi$. There is an $L>0$ such
+that $\nu$ is rotation invariant and its common projected quantile
+$q$ and the multiplier are
+\begin{equation}\label{family}
+ q(u)=L\,\frac{\sinh(z(u-1/2))}{\sinh(z/2)},\qquad
+ b=\frac{2L}{\pi z e^{z/2}\sinh(z/2)} .
+\end{equation}
+Every listed pair $z,L$ occurs. When $z=\pm i\pi$, the target is
+the uniform circle of radius $L$. In all other cases it has density
+with respect to planar area on $r=|x|<L$ given by
+\begin{equation}\label{density}
+ \rho(r)=\frac{\sqrt{C+z^2L^2}}{\pi(C+z^2r^2)\sqrt{L^2-r^2}},
+ \qquad C=\left(\frac{Lz}{\sinh(z/2)}\right)^2 .
+\end{equation}
+The density is zero outside the disk. The target fixes $L$ and $z^2$.
+\end{theorem}
+
+\subsection{Necessity}
+
+\begin{proof}[Proof of necessity]
+At $\mu=\nu$ we have $bF_\nu(z)=M_\nu>0$, so $b$ and $z$ are
+nonzero. For any rotation $R$ about the origin, the law of $RX$
+with $X\sim\nu$ has the same hull series and second moment as $\nu$.
+By \eqref{universal} its sliced distance to $\nu$ is zero. Thus
+$\nu$ is rotation invariant.
+
+The common projected quantile $q$ satisfies $q(1-u)=-q(u)$ almost
+everywhere. For the law $\mu_p$ of Section~4 and a direction with
+$\langle e,\theta\rangle>0$, the projected quantile is
+$\langle e,\theta\rangle$ on the top interval of length $p$ and
+zero elsewhere. For negative projections the interval moves to the
+bottom. The symmetry of $q$ and the angular mean
+$\int|\langle e,\theta\rangle|\,d\sigma(\theta)=2/\pi$ therefore give
+\[
+ bK_z(p)=\frac4\pi\int_{1-p}^1 q(u)\,du.
+\]
+Differentiate almost everywhere and put $u=1-p$. This gives
+\begin{equation}\label{analyticq}
+ q(u)=\frac{\pi b z e^{z/2}}{2}\sinh(z(u-1/2)).
+\end{equation}
+The right side provides a continuous representative on $[0,1]$.
+It is real and nondecreasing throughout, since it agrees almost
+everywhere with a real nondecreasing function. Its derivative at
+$1/2$ is nonzero and hence positive. It follows that
+\[
+ z^2=\frac{q'''(1/2)}{q'(1/2)}\in\mathbb R,\qquad
+ \frac{q'(u)}{q'(1/2)}=\cosh(z(u-1/2))\ge0 .
+\]
+Thus $z$ is real or purely imaginary. In the latter case the cosine
+must stay nonnegative from zero to $|\operatorname{Im}z|/2$, which
+forces $|\operatorname{Im}z|\le\pi$. Taking $L=q(1)>0$ gives
+\eqref{family} and the asserted uniqueness.
+\end{proof}
+
+\subsection{Existence and sufficiency}
+
+\begin{proof}[Proof of existence]
+At either endpoint the quantile is $-L\cos(\pi u)$, realised by the
+uniform circle. Otherwise $q'>0$ on the closed interval and
+$q'(u)^2=C+z^2q(u)^2$. Hence the proposed one-dimensional density is
+$f(x)=1/\sqrt{C+z^2x^2}$ on $(-L,L)$, with integral one.
+Both $C$ and $C+z^2L^2$ are positive.
+
+To verify \eqref{density}, integrate it along a vertical chord at
+$|x|<L$. Set $A=C+z^2x^2$, $D=z^2(L^2-x^2)$ and substitute
+$y=\sqrt{L^2-x^2}\sin t$. The marginal density becomes
+\[
+ \frac{\sqrt{A+D}}{\pi}
+ \int_{-\pi/2}^{\pi/2}\frac{dt}{A+D\sin^2 t}
+ =\frac{1}{\sqrt A}.
+\]
+Indeed the substitution $w=\tan t$ turns the integral into the
+integral of $1/(A+(A+D)w^2)$ over the real line. This proves the
+marginal formula and, by integration, total mass one. Rotation
+invariance gives every other marginal. The characteristic function
+argument following \eqref{SW} gives uniqueness of the planar law.
+\end{proof}
+
+\begin{proof}[Proof of sufficiency]
+Factoring the exponential difference in \eqref{quantile} gives
+\[
+ F_\mu(z)=\pi z e^{z/2}\int_0^1
+ \bar Q_\mu(u)\sinh(z(u-1/2))\,du.
+\]
+Multiplication by $b$ from \eqref{family} gives
+$2\int_0^1\bar Q_\mu(u)q(u)\,du=B(\mu,\nu)$, as required.
+\end{proof}
+
+The two signs are inseparable because
+$F_\mu(-z)=e^{-z}F_\mu(z)$ by \eqref{quantile}. The missing value
+$z=0$ is also instructive. As $z\to0$ along the admissible arguments,
+$q(u)\to L(2u-1)$ and \eqref{density} tends pointwise for $r<L$
+to $1/(2\pi L\sqrt{L^2-r^2})$. The corresponding law has uniform
+one-dimensional projections, the circular copula of Perlman and
+Wellner \cite{PW} after rescaling. The multiplier is singular at
+zero, where $F_\mu(0)=0$.
+
+\section{The Remaining Odd Frequencies}
+
+There is a second way to see the role of the circle. For independent
+uniform directions $\theta,\phi$ write
+\[
+ D_\mu=\mathbb E_{\theta,\phi}W_2^2(\mu_\theta,\mu_\phi),\qquad
+ H_k=\frac{2i}{k\pi^2}F_\mu(ik\pi)\quad(k=1,3,5,\ldots).
+\]
+Here $W_2$ is ordinary quadratic transport on the real line. The
+quantity $D_\mu$ measures how much the projected distributions differ.
+
+\begin{theorem}\label{parseval}
+All $H_k$ are real. For every planar law of finite second moment,
+\begin{equation}\label{energy}
+ M_\mu=D_\mu+\sum_{k=1,3,5,\ldots}H_k^2 .
+\end{equation}
+In particular
+\begin{equation}\label{squares}
+ \boxed{\displaystyle
+ 2\SW_2^2(\mu,\sigma)=D_\mu+(1-H_1)^2+
+ \sum_{k=3,5,7,\ldots}H_k^2 .}
+\end{equation}
+The term $D_\mu$ vanishes exactly for rotation-invariant laws.
+\end{theorem}
+
+\begin{proof}
+The quantiles in opposite directions are negatives of each other
+after $u$ is replaced by $1-u$, up to null sets. Thus $\bar Q_\mu$
+is antisymmetric about $1/2$. Its constant and even cosine
+coefficients vanish. For odd $k$, \eqref{quantile} gives
+\[
+ H_k=-2\int_0^1\bar Q_\mu(u)\cos(k\pi u)\,du.
+\]
+Cosine Parseval on $(0,1)$ yields
+$\sum H_k^2=2\int_0^1\bar Q_\mu(u)^2\,du$. Expanding the squared
+difference of two independent projected quantiles gives
+$D_\mu=M_\mu-2\int_0^1\bar Q_\mu(u)^2\,du$. This proves
+\eqref{energy}. Now substitute in \eqref{general} and complete the
+square. Finally, $D_\mu=0$ precisely when almost all projected laws
+are identical. Continuity of characteristic functions extends this
+to all directions, which is equivalent to rotation invariance.
+\end{proof}
+
+For the uniform unit circle, $D_\sigma=0$, $H_1=1$ and every
+higher odd coefficient vanishes. Equation~\eqref{squares} separates
+three contributions to a departure from the circle. They are the
+variation across directions, the error in the first coefficient
+and the higher odd coefficients of the mean quantile.
+
+\subsection{Two continuous examples}
+
+For uniform probability on the circle of radius $L>0$, scaling gives
+$H_1=L$ and $H_k=0$ for all higher odd $k$. Thus
+$2\SW_2^2=(1-L)^2$ with the unit circle as target.
+
+The limiting disk law from Section~5.2 behaves differently. All its
+projections are uniform on $(-L,L)$, so $M_\mu=2L^2/3$ and
+$D_\mu=0$. Integrating $L(2u-1)$ against the odd cosines gives
+\[
+ H_k=\frac{8L}{\pi^2k^2},\qquad
+ F_\mu(ik\pi)=-\frac{4iL}{k}\quad(k=1,3,5,\ldots).
+\]
+All odd frequencies now contribute. Substituting in \eqref{energy}
+recovers the classical sum
+\[
+ \sum_{j=0}^{\infty}\frac{1}{(2j+1)^4}=\frac{\pi^4}{96}.
+\]
+Thus the uniform circle and a disk law with uniform projections
+give, respectively, a single nonzero coefficient and an entire
+sequence decaying as the inverse square of the frequency.

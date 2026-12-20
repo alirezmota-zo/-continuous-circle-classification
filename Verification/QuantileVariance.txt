@@ -1,0 +1,6 @@
+'QuantileVariance.pair_variance_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileVariance.centered_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileVariance.mean_square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileVariance.pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileVariance.mean_integrable_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileVariance.integrated_pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]

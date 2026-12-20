@@ -1,0 +1,13 @@
+work/V5LocalModules/Affine.lean:35:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AffineSource.aff_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSource.aff_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSource.projected_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSource.Q_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+work/V5LocalModules/Affine.lean:147:4: warning: 'change ((∫ θ, Q (affineLaw s a μ) θ u ∂angleLaw : ℝ) : ℂ) * _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AffineSource.proj_angle_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSource.mean_affine_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSource.eval_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

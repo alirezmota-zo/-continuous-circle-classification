@@ -1,0 +1,4 @@
+'HullSeries.width_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HullSeries.expected_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HullSeries.hull_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HullSeries.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

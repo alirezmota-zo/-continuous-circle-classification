@@ -1,0 +1,15 @@
+work/V5LocalModules/UniversalCore.lean:42:26: warning: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [Pi.add_apply,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵] at hsum hadd
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UniversalCore.cross_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.moment_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.cross_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.cost_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.Q_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.meanQ_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.universal_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCore.universal_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

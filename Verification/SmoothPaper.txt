@@ -1,0 +1,4 @@
+'SmoothPaper.circle_moment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPaper.multiplier_half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPaper.smooth_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothPaper.all_source_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

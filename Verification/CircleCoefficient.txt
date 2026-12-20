@@ -1,0 +1,3 @@
+'CircleCoefficient.reflected_cos_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleCoefficient.cos_power_integrate_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircleCoefficient.coefficient_from_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]

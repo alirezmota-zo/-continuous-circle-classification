@@ -1,0 +1,3 @@
+'CycleHull.det_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleHull.mem_hull_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleHull.hull_eq_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]

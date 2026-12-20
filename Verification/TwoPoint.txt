@@ -1,0 +1,24 @@
+'TwoPoint.source_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.source_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.source_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.step_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.quantile_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.projected_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.max_cos_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.min_cos_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.mean_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+work/V5LocalModules/TwoPoint.lean:317:12: warning: This simp argument is unused:
+  h₁
+
+Hint: Omit it from the simp argument list.
+  simp [h₁̵,̵h̵₂, ̲sub_eq_add_neg, ̲add_smul, ̲neg_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TwoPoint.upper_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.lower_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.mean_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.antisym_interval_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.cross_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.expDiff_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.tail_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoint.evaluation_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

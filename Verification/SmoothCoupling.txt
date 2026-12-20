@@ -1,0 +1,5 @@
+work/V5LocalModules/SmoothCoupling.lean:61:13: warning: `MeasureTheory.measureReal_univ_eq_one` has been deprecated: Use `MeasureTheory.probReal_univ` instead
+'SmoothCoupling.coupling_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCoupling.coupling_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCoupling.coupling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCoupling.joint_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

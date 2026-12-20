@@ -1,0 +1,5 @@
+'LimitConvergence.real_density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitConvergence.imag_density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitConvergence.real_profile_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitConvergence.imag_profile_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LimitConvergence.param_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

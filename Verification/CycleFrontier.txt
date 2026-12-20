@@ -1,0 +1,2 @@
+'CycleFrontier.hull_eq_closedHalfplanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleFrontier.frontier_eq_supportingFaces' depends on axioms: [propext, Classical.choice, Quot.sound]

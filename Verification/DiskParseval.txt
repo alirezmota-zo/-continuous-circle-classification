@@ -1,0 +1,5 @@
+'DiskParseval.disk_Evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskParseval.odd_zeta_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskParseval.disk_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskParseval.disk_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskParseval.disk_second' depends on axioms: [propext, Classical.choice, Quot.sound]

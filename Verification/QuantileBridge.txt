@@ -1,0 +1,9 @@
+work/V5LocalModules/QuantileBridge.lean:18:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'QuantileBridge.extract_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileBridge.extract_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileBridge.continuous_rep_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileBridge.extract_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileBridge.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantileBridge.scalar_sufficiency' depends on axioms: [propext, Classical.choice, Quot.sound]

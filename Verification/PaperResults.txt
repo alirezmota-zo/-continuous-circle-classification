@@ -1,0 +1,9 @@
+work/V5LocalModules/PaperResults.lean:70:95: warning: unused variable `hM`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'PaperResults.exact_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperResults.circle_expected_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperResults.circle_identity_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperResults.paper_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperResults.circle_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperResults.circle_entire' depends on axioms: [propext, Classical.choice, Quot.sound]

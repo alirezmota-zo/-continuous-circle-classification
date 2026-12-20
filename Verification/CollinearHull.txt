@@ -1,0 +1,4 @@
+'CollinearHull.semiperimeter_segment_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollinearHull.semiperimeter_point_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollinearHull.hull_of_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollinearHull.degenerate_of_small_hull' depends on axioms: [propext, Classical.choice, Quot.sound]

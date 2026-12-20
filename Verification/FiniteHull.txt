@@ -1,0 +1,4 @@
+'FiniteHull.minimal_generators_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHull.finite_hull_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHull.noncollinear_hull_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteHull.ordinary_semiperimeter' depends on axioms: [propext, Classical.choice, Quot.sound]

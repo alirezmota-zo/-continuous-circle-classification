@@ -1,0 +1,2 @@
+info: AllDeclarationsAudit.lean:9:0: Project modules: 57, constants: 1209, theorem constants: 1079, definition constants: 130
+info: AllDeclarationsAudit.lean:9:0: Union of all transitive axiom dependencies: [propext, Quot.sound, Classical.choice]

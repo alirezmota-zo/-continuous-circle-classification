@@ -1,0 +1,664 @@
+✔ [3215/3356] Built Mathlib.Order.Monotone.Union (6.0s)
+✔ [3216/3356] Built Mathlib.Order.Filter.Germ.OrderedMonoid (6.6s)
+✔ [3217/3356] Built Mathlib.Order.Monotone.Extension (6.1s)
+✔ [3218/3356] Built Mathlib.Algebra.Order.Group.DenselyOrdered (6.2s)
+✔ [3219/3356] Built Mathlib.MeasureTheory.Order.Group.Lattice (6.3s)
+✔ [3220/3356] Built Mathlib.Order.SuccPred.IntervalSucc (6.9s)
+✔ [3221/3356] Built Mathlib.Analysis.Normed.Group.NullSubmodule (6.8s)
+✔ [3222/3356] Built Mathlib.MeasureTheory.Measure.RegularityCompacts (6.8s)
+✔ [3223/3356] Built Mathlib.MeasureTheory.Group.AEStabilizer (7.4s)
+✔ [3224/3356] Built Mathlib.MeasureTheory.Function.LpSeminorm.Trim (6.6s)
+✔ [3225/3356] Built Mathlib.Topology.Algebra.Module.PerfectPairing (7.4s)
+✔ [3226/3356] Built Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp (7.9s)
+✔ [3227/3356] Built Mathlib.Probability.Kernel.Disintegration.MeasurableStieltjes (7.9s)
+✔ [3228/3356] Built Mathlib.Analysis.SpecialFunctions.MulExpNegMulSq (7.5s)
+✔ [3229/3356] Built Mathlib.Order.Interval.Finset.Gaps (7.6s)
+✔ [3230/3356] Built Mathlib.MeasureTheory.Group.IntegralConvolution (7.6s)
+✔ [3231/3356] Built Mathlib.Probability.Kernel.Defs (8.1s)
+✔ [3232/3356] Built Mathlib.Analysis.RCLike.BoundedContinuous (7.8s)
+✔ [3233/3356] Built Mathlib.MeasureTheory.Covering.Vitali (8.1s)
+✔ [3234/3356] Built Mathlib.Analysis.SpecialFunctions.Complex.Analytic (7.6s)
+✔ [3235/3356] Built Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym (8.8s)
+✔ [3236/3356] Built Mathlib.Analysis.Fourier.BoundedContinuousFunctionChar (8.6s)
+✔ [3237/3356] Built Mathlib.Order.Monotone.Odd (2.7s)
+✔ [3238/3356] Built Mathlib.MeasureTheory.Integral.IntervalIntegral.Slope (8.7s)
+✔ [3239/3356] Built Mathlib.Order.Filter.Ring (2.9s)
+✔ [3240/3356] Built Mathlib.Algebra.Polynomial.Module.Basic (8.7s)
+✔ [3241/3356] Built Mathlib.MeasureTheory.Function.UniformIntegrable (8.8s)
+✔ [3242/3356] Built Mathlib.Topology.EMetricSpace.BoundedVariation (9.4s)
+✔ [3243/3356] Built Mathlib.Topology.Algebra.Order.LiminfLimsup (3.5s)
+✔ [3244/3356] Built Mathlib.Algebra.BigOperators.Group.Finset.Gaps (2.9s)
+✔ [3245/3356] Built Mathlib.Analysis.InnerProductSpace.ProdL2 (10s)
+✔ [3246/3356] Built Mathlib.MeasureTheory.Group.AddCircle (4.5s)
+✔ [3247/3356] Built Mathlib.Probability.Kernel.Basic (4.0s)
+✔ [3248/3356] Built Mathlib.MeasureTheory.Covering.DensityTheorem (4.2s)
+✔ [3249/3356] Built Mathlib.Probability.Moments.IntegrableExpMul (5.6s)
+✔ [3250/3356] Built Mathlib.MeasureTheory.Function.AEEqOfIntegral (4.3s)
+✔ [3251/3356] Built Mathlib.MeasureTheory.Integral.BoundedContinuousFunction (3.7s)
+✔ [3252/3356] Built Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable (5.0s)
+✔ [3253/3356] Built Mathlib.Analysis.Calculus.Taylor (5.1s)
+✔ [3254/3356] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp (5.6s)
+✔ [3255/3356] Built Mathlib.Analysis.InnerProductSpace.Dual (6.9s)
+✔ [3256/3356] Built Mathlib.Probability.Kernel.Composition.CompNotation (2.7s)
+✔ [3257/3356] Built Mathlib.Probability.Kernel.MeasurableLIntegral (2.0s)
+✔ [3258/3356] Built Mathlib.MeasureTheory.Covering.OneDim (2.9s)
+✔ [3259/3356] Built Mathlib.Probability.Kernel.Composition.MapComap (3.7s)
+✔ [3260/3356] Built Mathlib.Probability.Independence.Kernel.Indep (3.9s)
+✔ [3261/3356] Built Mathlib.MeasureTheory.Function.ConditionalExpectation.Unique (2.9s)
+✔ [3262/3356] Built Mathlib.MeasureTheory.Measure.HasOuterApproxClosed (3.1s)
+✔ [3263/3356] Built Mathlib.Analysis.SpecialFunctions.MulExpNegMulSqIntegral (3.8s)
+✔ [3264/3356] Built Mathlib.Probability.Kernel.Composition.Comp (2.8s)
+✔ [3265/3356] Built Mathlib.Probability.Kernel.Composition.ParallelComp (2.4s)
+ℹ [3266/3356] Built CircleCoefficient (17s)
+info: CircleCoefficient.lean:62:0: 'CircleCoefficient.reflected_cos_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircleCoefficient.lean:63:0: 'CircleCoefficient.cos_power_integrate_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircleCoefficient.lean:64:0: 'CircleCoefficient.coefficient_from_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3267/3356] Built QuantileVariance (18s)
+info: QuantileVariance.lean:130:0: 'QuantileVariance.pair_variance_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileVariance.lean:131:0: 'QuantileVariance.centered_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileVariance.lean:132:0: 'QuantileVariance.mean_square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileVariance.lean:133:0: 'QuantileVariance.pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileVariance.lean:134:0: 'QuantileVariance.mean_integrable_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileVariance.lean:135:0: 'QuantileVariance.integrated_pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3268/3356] Built Mathlib.Analysis.Calculus.Monotone (3.1s)
+✔ [3269/3356] Built Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm (3.2s)
+✔ [3270/3356] Built Mathlib.Probability.Kernel.Composition.CompMap (1.9s)
+✔ [3271/3356] Built Mathlib.MeasureTheory.Measure.FiniteMeasureExt (2.7s)
+ℹ [3272/3356] Built OddCosine (20s)
+info: OddCosine.lean:291:0: 'OddCosine.reflected_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OddCosine.lean:292:0: 'OddCosine.circle_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OddCosine.lean:293:0: 'OddCosine.circle_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OddCosine.lean:294:0: 'OddCosine.circle_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OddCosine.lean:295:0: 'OddCosine.cosine_parseval_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OddCosine.lean:296:0: 'OddCosine.coeff_even_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OddCosine.lean:297:0: 'OddCosine.odd_cosine_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3273/3356] Built Mathlib.Analysis.BoundedVariation (2.1s)
+✔ [3274/3356] Built Mathlib.Probability.Kernel.Composition.CompProd (2.6s)
+✔ [3275/3356] Built Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL2 (4.8s)
+✔ [3276/3356] Built Mathlib.Probability.Kernel.Composition.Prod (2.4s)
+✔ [3277/3356] Built Mathlib.Probability.Kernel.Composition.MeasureCompProd (2.6s)
+✔ [3278/3356] Built Mathlib.Probability.Kernel.Composition.KernelLemmas (1.8s)
+✔ [3279/3356] Built Mathlib.Probability.Kernel.Disintegration.CDFToKernel (3.6s)
+✔ [3280/3356] Built Mathlib.MeasureTheory.Function.AbsolutelyContinuous (4.5s)
+✔ [3281/3356] Built Mathlib.MeasureTheory.Measure.CharacteristicFunction (4.9s)
+✔ [3282/3356] Built Mathlib.Probability.Kernel.Composition.MeasureComp (1.8s)
+✔ [3283/3356] Built Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL1 (4.3s)
+✔ [3284/3356] Built Mathlib.Probability.Kernel.Disintegration.CondCDF (2.1s)
+✔ [3285/3356] Built Mathlib.Probability.CDF (1.9s)
+✔ [3286/3356] Built Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic (2.9s)
+✔ [3287/3356] Built Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable (4.1s)
+✔ [3288/3356] Built Mathlib.Probability.Independence.Kernel.IndepFun (3.0s)
+✔ [3289/3356] Built Mathlib.Probability.Notation (1.9s)
+ℹ [3290/3356] Built CanonicalQuantile (3.9s)
+info: CanonicalQuantile.lean:116:0: 'CanonicalQuantile.quantile_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalQuantile.lean:117:0: 'CanonicalQuantile.quantile_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalQuantile.lean:118:0: 'CanonicalQuantile.quantile_joint_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalQuantile.lean:119:0: 'CanonicalQuantile.quantile_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3291/3356] Built Mathlib.Probability.Independence.Basic (2.0s)
+✔ [3292/3356] Built Mathlib.Probability.Independence.Integrable (2.2s)
+✔ [3293/3356] Built Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun (5.8s)
+✔ [3294/3356] Built Mathlib.Probability.Density (2.8s)
+✔ [3295/3356] Built Mathlib.Probability.Independence.Integration (2.6s)
+ℹ [3296/3356] Built AngularMoments (6.1s)
+info: AngularMoments.lean:157:0: 'AngularMoments.angular_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularMoments.lean:158:0: 'AngularMoments.Q_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularMoments.lean:159:0: 'AngularMoments.Q_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularMoments.lean:160:0: 'AngularMoments.Q_joint_second_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularMoments.lean:161:0: 'AngularMoments.integrated_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3297/3356] Built Mathlib.Probability.Moments.Covariance (2.4s)
+ℹ [3298/3356] Built Optimal (8.1s)
+info: Optimal.lean:275:0: 'QuantileOptimal.sync_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:276:0: 'QuantileOptimal.sync_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:277:0: 'QuantileOptimal.sync_crossR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:278:0: 'QuantileOptimal.layer_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:279:0: 'QuantileOptimal.cost_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:280:0: 'QuantileOptimal.sync_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:281:0: 'QuantileOptimal.W2sq_eq_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Optimal.lean:282:0: 'QuantileOptimal.quantile_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3299/3356] Built OrderStatistics (10s)
+info: OrderStatistics.lean:101:0: 'OrderStatistics.maximum_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:102:0: 'OrderStatistics.minimum_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:103:0: 'OrderStatistics.uniform_max_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:104:0: 'OrderStatistics.iid_quantile_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:105:0: 'OrderStatistics.max_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:152:0: 'OrderStatistics.maximum_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:252:0: 'OrderStatistics.minimum_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:253:0: 'OrderStatistics.iid_uniform_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:254:0: 'OrderStatistics.minimum_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:255:0: 'OrderStatistics.max_quantile_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:256:0: 'OrderStatistics.min_quantile_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:282:0: 'OrderStatistics.max_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderStatistics.lean:283:0: 'OrderStatistics.min_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3300/3356] Built Mathlib.Probability.Moments.Variance (3.1s)
+⚠ [3301/3356] Built Targets (7.9s)
+warning: Targets.lean:25:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Targets.lean:30:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Targets.lean:203:0: 'TargetKernel.rational_improper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:205:0: 'TargetKernel.rational_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Targets.lean:223:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Targets.lean:243:0: 'TargetKernel.extract_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:244:0: 'TargetKernel.exp_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:271:0: 'TargetKernel.uniqueness_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:273:0: 'TargetKernel.monotone_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:274:0: 'TargetKernel.multiplier_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:276:0: 'TargetKernel.real_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:277:0: 'TargetKernel.cosine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:278:0: 'TargetKernel.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:279:0: 'TargetKernel.density_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Targets.lean:280:0: 'TargetKernel.quantile_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3302/3356] Built QuantileSymmetry (5.6s)
+info: QuantileSymmetry.lean:92:0: 'CanonicalQuantile.monotone_profiles_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileSymmetry.lean:93:0: 'CanonicalQuantile.uniform_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileSymmetry.lean:94:0: 'CanonicalQuantile.neg_quantile_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3303/3356] Built Affine (7.1s)
+warning: Affine.lean:35:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Affine.lean:72:0: 'AffineSource.aff_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Affine.lean:73:0: 'AffineSource.aff_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Affine.lean:74:0: 'AffineSource.projected_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Affine.lean:75:0: 'AffineSource.Q_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Affine.lean:147:4: 'change ((∫ θ, Q (affineLaw s a μ) θ u ∂angleLaw : ℝ) : ℂ) * _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Affine.lean:156:0: 'AffineSource.proj_angle_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Affine.lean:157:0: 'AffineSource.mean_affine_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Affine.lean:158:0: 'AffineSource.eval_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3304/3356] Built CanonicalSeparation (7.7s)
+info: CanonicalSeparation.lean:105:0: 'CanonicalSeparation.cf_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalSeparation.lean:106:0: 'CanonicalSeparation.ae_projections_determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalSeparation.lean:107:0: 'CanonicalSeparation.ae_quantiles_determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalSeparation.lean:108:0: 'CanonicalSeparation.squared_difference_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CanonicalSeparation.lean:109:0: 'CanonicalSeparation.slicedCost_zero_determines' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3305/3356] Built Mathlib.Probability.HasLaw (2.9s)
+ℹ [3306/3356] Built ConvexSweep (7.8s)
+info: ConvexSweep.lean:169:0: 'ConvexSweep.projection_det_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:170:0: 'ConvexSweep.local_max_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:171:0: 'ConvexSweep.local_min_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:172:0: 'ConvexSweep.monotone_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:173:0: 'ConvexSweep.convex_cycle_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:298:0: 'ConvexSweep.periodic_nat_mod' depends on axioms: [propext, Quot.sound]
+info: ConvexSweep.lean:299:0: 'ConvexSweep.periodic_sum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:300:0: 'ConvexSweep.supporting_cycle_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:394:0: 'ConvexSweep.angle_singleton_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:395:0: 'ConvexSweep.generic_projection_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:396:0: 'ConvexSweep.generic_cycle_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConvexSweep.lean:397:0: 'ConvexSweep.supporting_cycle_variation_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3307/3356] Built Mathlib.Probability.IdentDistrib (2.9s)
+ℹ [3308/3356] Built FiniteCycle (4.1s)
+info: FiniteCycle.lean:68:0: 'FiniteCycle.strictCycle_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteCycle.lean:69:0: 'FiniteCycle.exists_supporting_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3309/3356] Built QuantileBridge (7.7s)
+warning: QuantileBridge.lean:18:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: QuantileBridge.lean:46:0: 'QuantileBridge.extract_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileBridge.lean:118:0: 'QuantileBridge.extract_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileBridge.lean:119:0: 'QuantileBridge.continuous_rep_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileBridge.lean:120:0: 'QuantileBridge.extract_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileBridge.lean:169:0: 'QuantileBridge.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuantileBridge.lean:170:0: 'QuantileBridge.scalar_sufficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3310/3356] Built SupportingNeighbor (5.5s)
+info: SupportingNeighbor.lean:261:0: 'SupportingNeighbor.cycle_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupportingNeighbor.lean:262:0: 'SupportingNeighbor.local_min_support_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupportingNeighbor.lean:263:0: 'SupportingNeighbor.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupportingNeighbor.lean:264:0: 'SupportingNeighbor.outgoing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupportingNeighbor.lean:265:0: 'SupportingNeighbor.incoming_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupportingNeighbor.lean:266:0: 'SupportingNeighbor.no_reverse_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupportingNeighbor.lean:267:0: 'SupportingNeighbor.successor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3311/3356] Built Mathlib.Probability.Moments.Basic (2.0s)
+ℹ [3312/3356] Built Circle (8.7s)
+info: Circle.lean:243:0: 'CircleEGF.circle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:244:0: 'CircleEGF.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:245:0: 'CircleEGF.unique_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:246:0: 'CircleEGF.entire_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:247:0: 'CircleEGF.price_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:248:0: 'CircleEGF.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:249:0: 'CircleEGF.circle_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circle.lean:250:0: 'CircleEGF.continuous_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3313/3356] Built Existence (9.2s)
+warning: Existence.lean:21:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Existence.lean:26:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Existence.lean:160:0: 'TargetExistence.normalizedR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:161:0: 'TargetExistence.normalizedI' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:163:0: 'TargetExistence.qR_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:164:0: 'TargetExistence.qI_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:165:0: 'TargetExistence.normalizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:166:0: 'TargetExistence.qR_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:167:0: 'TargetExistence.qI_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:168:0: 'TargetExistence.qR_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:169:0: 'TargetExistence.qI_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:170:0: 'TargetExistence.qI_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:171:0: 'TargetExistence.qR_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Existence.lean:172:0: 'TargetExistence.qI_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3314/3356] Built ExtremeFinite (6.7s)
+warning: ExtremeFinite.lean:34:55: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ExtremeFinite.lean:327:0: 'ExtremeFinite.minimal_generators_subset_of_hull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:328:0: 'ExtremeFinite.minimal_generators_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:330:0: 'ExtremeFinite.hull_card_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:331:0: 'ExtremeFinite.noncollinear_minimal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:333:0: 'ExtremeFinite.support_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:334:0: 'ExtremeFinite.support_line_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:336:0: 'ExtremeFinite.scalar_multiple_of_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:337:0: 'ExtremeFinite.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:338:0: 'ExtremeFinite.minimal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtremeFinite.lean:339:0: 'ExtremeFinite.strict_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3315/3356] Built TwoPoint (14s)
+info: TwoPoint.lean:155:0: 'TwoPoint.source_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:156:0: 'TwoPoint.source_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:157:0: 'TwoPoint.source_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:158:0: 'TwoPoint.step_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:159:0: 'TwoPoint.quantile_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:160:0: 'TwoPoint.projected_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:265:0: 'TwoPoint.max_cos_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:266:0: 'TwoPoint.min_cos_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:267:0: 'TwoPoint.mean_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: TwoPoint.lean:317:12: This simp argument is unused:
+  h₁
+
+Hint: Omit it from the simp argument list.
+  simp [h₁̵,̵h̵₂, ̲sub_eq_add_neg, ̲add_smul, ̲neg_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: TwoPoint.lean:359:0: 'TwoPoint.upper_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:360:0: 'TwoPoint.lower_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:361:0: 'TwoPoint.mean_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:362:0: 'TwoPoint.antisym_interval_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:363:0: 'TwoPoint.cross_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:421:0: 'TwoPoint.expDiff_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:422:0: 'TwoPoint.tail_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoPoint.lean:423:0: 'TwoPoint.evaluation_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3316/3356] Built Mathlib.Probability.Moments.ComplexMGF (2.8s)
+ℹ [3317/3356] Built CycleEdges (4.2s)
+info: CycleEdges.lean:152:0: 'CycleEdges.supporting_edge_subset_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleEdges.lean:153:0: 'CycleEdges.det_segment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleEdges.lean:154:0: 'CycleEdges.strict_supporting_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleEdges.lean:155:0: 'CycleEdges.endpoint_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleEdges.lean:156:0: 'CycleEdges.supporting_edges_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3318/3356] Built UniversalScalar (5.8s)
+info: UniversalScalar.lean:102:0: 'UniversalScalar.profile_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalScalar.lean:103:0: 'UniversalScalar.kernel_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3319/3356] Built Mathlib.Probability.Moments.MGFAnalytic (2.5s)
+⚠ [3320/3356] Built EvalContinuity (4.8s)
+warning: EvalContinuity.lean:82:13: `MeasureTheory.measureReal_univ_eq_one` has been deprecated: Use `MeasureTheory.probReal_univ` instead
+info: EvalContinuity.lean:114:0: 'EvalContinuity.eval_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EvalContinuity.lean:115:0: 'EvalContinuity.L1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EvalContinuity.lean:116:0: 'EvalContinuity.evaluation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3321/3356] Built UniversalCore (7.6s)
+warning: UniversalCore.lean:42:26: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [Pi.add_apply,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵] at hsum hadd
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: UniversalCore.lean:158:0: 'UniversalCore.cross_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:159:0: 'UniversalCore.moment_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:160:0: 'UniversalCore.cross_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:161:0: 'UniversalCore.cost_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:162:0: 'UniversalCore.Q_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:163:0: 'UniversalCore.meanQ_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:164:0: 'UniversalCore.universal_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalCore.lean:165:0: 'UniversalCore.universal_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3322/3356] Built Mathlib.Probability.Distributions.Gaussian.Real (3.3s)
+ℹ [3323/3356] Built Planar (18s)
+info: Planar.lean:431:0: 'PlanarTarget.profile_map_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:433:0: 'PlanarTarget.uniform01_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:434:0: 'PlanarTarget.profile_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:491:0: 'PlanarTarget.exists_for_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:493:0: 'PlanarTarget.disk_ae_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:494:0: 'PlanarTarget.disk_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:495:0: 'PlanarTarget.disk_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:496:0: 'PlanarTarget.profile_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:498:0: 'PlanarTarget.rot_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:499:0: 'PlanarTarget.radial_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:500:0: 'PlanarTarget.disk_rotation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:501:0: 'PlanarTarget.rotation_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:503:0: 'PlanarTarget.disk_fst_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:504:0: 'PlanarTarget.disk_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:506:0: 'PlanarTarget.disk_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:508:0: 'PlanarTarget.chord_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:510:0: 'PlanarTarget.projections_determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Planar.lean:511:0: 'PlanarTarget.rational_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3324/3356] Built UniversalEquivalence (7.4s)
+warning: UniversalEquivalence.lean:160:2: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: UniversalEquivalence.lean:185:0: 'UniversalEquivalence.universal_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalEquivalence.lean:186:0: 'UniversalEquivalence.radial_cross_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalEquivalence.lean:187:0: 'UniversalEquivalence.necessity_given_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalEquivalence.lean:188:0: 'UniversalEquivalence.admissible_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalEquivalence.lean:189:0: 'UniversalEquivalence.sufficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3325/3356] Built Families (8.4s)
+info: Families.lean:64:0: 'PlanarFamilies.real_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Families.lean:65:0: 'PlanarFamilies.imaginary_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Families.lean:66:0: 'PlanarFamilies.real_family_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Families.lean:67:0: 'PlanarFamilies.imaginary_family_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3326/3356] Built Endpoint (8.9s)
+info: Endpoint.lean:73:0: 'CircleEndpoint.circle_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:74:0: 'CircleEndpoint.circle_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:137:0: 'CircleEndpoint.circle_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:228:0: 'CircleEndpoint.uniform_profile_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:229:0: 'CircleEndpoint.circle_endpoint_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:230:0: 'CircleEndpoint.endpoint_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:245:0: 'CircleEndpoint.endpoint_negative_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3327/3356] Built Gaussian (11s)
+warning: Gaussian.lean:72:26: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵d̵e̵n̵s̵i̵t̵y̵M̵i̵x̵]̵[̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲d̲e̲n̲s̲i̲t̲y̲M̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gaussian.lean:72:40: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵d̵e̵n̵s̵i̵t̵y̵M̵i̵x̵]̵[̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲d̲e̲n̲s̲i̲t̲y̲M̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Gaussian.lean:226:0: 'GaussianApprox.standardized_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaussian.lean:227:0: 'GaussianApprox.standardized_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaussian.lean:228:0: 'GaussianApprox.standardized_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaussian.lean:229:0: 'GaussianApprox.standardized_smooth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaussian.lean:230:0: 'GaussianApprox.standardized_sq_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Gaussian.lean:337:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: Gaussian.lean:344:0: 'GaussianApprox.raw_eq_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaussian.lean:345:0: 'GaussianApprox.standardized_eq_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gaussian.lean:346:0: 'GaussianApprox.standardized_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3328/3356] Built UniversalExistence (3.6s)
+warning: UniversalExistence.lean:57:13: This simp argument is unused:
+  Complex.ofReal_sinh
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵f̵N̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲d̲i̲v̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲n̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲f̲N̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UniversalExistence.lean:57:33: This simp argument is unused:
+  Complex.ofReal_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵f̵N̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲i̲n̲h̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲d̲i̲v̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲n̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲f̲N̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UniversalExistence.lean:57:52: This simp argument is unused:
+  Complex.ofReal_div
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵f̵N̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲i̲n̲h̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲n̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲f̲N̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UniversalExistence.lean:57:71: This simp argument is unused:
+  Complex.ofReal_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵f̵N̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲i̲n̲h̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲d̲i̲v̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲f̲N̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UniversalExistence.lean:57:90: This simp argument is unused:
+  Complex.ofReal_ofNat
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵f̵N̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲i̲n̲h̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲d̲i̲v̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UniversalExistence.lean:57:111: This simp argument is unused:
+  Complex.ofReal_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵d̵i̵v̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵f̵N̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲i̲n̲h̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲d̲i̲v̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲f̲N̲a̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UniversalExistence.lean:59:39: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: UniversalExistence.lean:128:0: 'UniversalExistence.exists_unique_radial_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3329/3356] Built SmoothCoupling (5.8s)
+warning: SmoothCoupling.lean:61:13: `MeasureTheory.measureReal_univ_eq_one` has been deprecated: Use `MeasureTheory.probReal_univ` instead
+info: SmoothCoupling.lean:115:0: 'SmoothCoupling.coupling_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothCoupling.lean:116:0: 'SmoothCoupling.coupling_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothCoupling.lean:117:0: 'SmoothCoupling.coupling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothCoupling.lean:118:0: 'SmoothCoupling.joint_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3330/3356] Built ProfileUniqueness (4.9s)
+info: ProfileUniqueness.lean:34:0: 'ProfileUniqueness.target_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3331/3356] Built CircleTransport (5.5s)
+info: CircleTransport.lean:32:0: 'CircleTransport.circle_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CircleTransport.lean:33:0: 'CircleTransport.circle_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3332/3356] Built LimitDisk (5.9s)
+info: LimitDisk.lean:77:0: 'LimitDisk.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LimitDisk.lean:78:0: 'LimitDisk.projected_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LimitDisk.lean:79:0: 'LimitDisk.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3333/3356] Built ExplicitTargets (7.4s)
+info: ExplicitTargets.lean:86:0: 'ExplicitTargets.real_target_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExplicitTargets.lean:87:0: 'ExplicitTargets.imaginary_target_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3334/3356] Built SmoothReduction (6.0s)
+info: SmoothReduction.lean:72:0: 'SmoothReduction.smooth_test_standardized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothReduction.lean:73:0: 'SmoothReduction.raw_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothReduction.lean:74:0: 'SmoothReduction.twoPoint_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3335/3356] Built LimitConvergence (4.6s)
+info: LimitConvergence.lean:101:0: 'LimitConvergence.real_density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LimitConvergence.lean:102:0: 'LimitConvergence.imag_density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LimitConvergence.lean:103:0: 'LimitConvergence.real_profile_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LimitConvergence.lean:104:0: 'LimitConvergence.imag_profile_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LimitConvergence.lean:105:0: 'LimitConvergence.param_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3336/3356] Built AngularParseval (14s)
+info: AngularParseval.lean:205:0: 'AngularMoments.angularD_zero_iff_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:346:0: 'AngularMoments.circle_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:347:0: 'AngularMoments.circle_higher_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:348:0: 'AngularMoments.scaled_circle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:350:0: 'AngularMoments.circle_quantile_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:351:0: 'AngularMoments.circle_cross_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:352:0: 'AngularMoments.circle_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:354:0: 'AngularMoments.oddH_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:355:0: 'AngularMoments.projected_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:356:0: 'AngularMoments.Q_half_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:357:0: 'AngularMoments.meanQ_antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:358:0: 'AngularMoments.meanQ_square_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:359:0: 'AngularMoments.angular_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AngularParseval.lean:360:0: 'AngularMoments.angular_odd_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3337/3356] Built SmoothClassification (4.9s)
+info: SmoothClassification.lean:44:0: 'SmoothClassification.full_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothClassification.lean:45:0: 'SmoothClassification.smooth_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3338/3356] Built ProfileSeries (4.0s)
+warning: ProfileSeries.lean:27:119: This simp argument is unused:
+  abs_of_nonneg (show 0 ≤ (n.factorial : ℝ) by positivity)
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵o̵r̵m̵_̵m̵u̵l̵,̵n̵o̵r̵m̵_̵d̵i̵v̵,̵n̵o̵r̵m̵_̵p̵o̵w̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵r̵e̵a̵l̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵ ̵(̵s̵h̵o̵w̵ ̵0̵ ̵≤̵ ̵(̵n̵.̵f̵a̵c̵t̵o̵r̵i̵a̵l̵:̵ℝ̵)̵ ̵b̵y̵ ̵p̵o̵s̵i̵t̵i̵v̵i̵t̵y̵)̵]̵[̲n̲o̲r̲m̲_̲m̲u̲l̲,̲ ̲n̲o̲r̲m̲_̲d̲i̲v̲,̲ ̲n̲o̲r̲m̲_̲p̲o̲w̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲r̲e̲a̲l̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲n̲a̲t̲C̲a̲s̲t̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ProfileSeries.lean:30:16: This simp argument is unused:
+  Set.uIoc_of_le (by norm_num : (0 : ℝ) ≤ 1)
+
+Hint: Omit it from the simp argument list.
+  simp [̵S̵e̵t̵.̵u̵I̵o̵c̵_̵o̵f̵_̵l̵e̵ ̵(̵b̵y̵ ̵n̵o̵r̵m̵_̵n̵u̵m̵ ̵:̵ ̵(̵0̵:̵ℝ̵)̵ ̵≤̵ ̵1̵)̵]̵ ̵at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ProfileSeries.lean:79:0: 'ProfileSeries.exp_integral_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProfileSeries.lean:80:0: 'ProfileSeries.profile_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3339/3356] Built SmoothFinal (6.5s)
+info: SmoothFinal.lean:51:0: 'SmoothFinal.quantile_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothFinal.lean:52:0: 'SmoothFinal.smooth_only_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothFinal.lean:53:0: 'SmoothFinal.smooth_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3340/3356] Built DiskParseval (7.7s)
+info: DiskParseval.lean:163:0: 'DiskParseval.disk_Evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DiskParseval.lean:164:0: 'DiskParseval.odd_zeta_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DiskParseval.lean:166:0: 'DiskParseval.disk_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DiskParseval.lean:167:0: 'DiskParseval.disk_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DiskParseval.lean:168:0: 'DiskParseval.disk_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3341/3356] Built HullGeometry (58s)
+info: HullGeometry.lean:128:0: 'HullGeometry.projected_convex_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:129:0: 'HullGeometry.projectedWidth_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:130:0: 'HullGeometry.projectedWidth_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:131:0: 'HullGeometry.intrinsicSemiperimeter_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:277:0: 'HullGeometry.angular_abs_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:278:0: 'HullGeometry.projected_boundary_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:279:0: 'HullGeometry.cauchy_for_boundary_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:408:0: 'HullGeometry.semiperimeter_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:409:0: 'HullGeometry.semiperimeter_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:410:0: 'HullGeometry.semiperimeter_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:411:0: 'HullGeometry.semiperimeter_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullGeometry.lean:412:0: 'HullGeometry.semiperimeter_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3342/3356] Built StrictCauchy (3.7s)
+info: StrictCauchy.lean:108:0: 'StrictCauchy.periodic_vertex_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StrictCauchy.lean:109:0: 'StrictCauchy.projectedWidth_of_same_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StrictCauchy.lean:110:0: 'StrictCauchy.exact_semiperimeter_of_strict_convex_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3343/3356] Built HullSeries (6.3s)
+info: HullSeries.lean:152:0: 'HullSeries.width_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullSeries.lean:153:0: 'HullSeries.expected_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullSeries.lean:154:0: 'HullSeries.hull_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullSeries.lean:155:0: 'HullSeries.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3344/3356] Built CycleHull (3.7s)
+info: CycleHull.lean:94:0: 'CycleHull.det_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleHull.lean:95:0: 'CycleHull.mem_hull_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleHull.lean:96:0: 'CycleHull.hull_eq_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3345/3356] Built CollinearHull (5.9s)
+info: CollinearHull.lean:79:0: 'CollinearHull.semiperimeter_segment_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollinearHull.lean:80:0: 'CollinearHull.semiperimeter_point_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollinearHull.lean:81:0: 'CollinearHull.hull_of_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollinearHull.lean:82:0: 'CollinearHull.degenerate_of_small_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3346/3356] Built CycleFrontier (12s)
+info: CycleFrontier.lean:165:0: 'CycleFrontier.hull_eq_closedHalfplanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CycleFrontier.lean:166:0: 'CycleFrontier.frontier_eq_supportingFaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3347/3356] Built FiniteHull (10s)
+info: FiniteHull.lean:143:0: 'FiniteHull.minimal_generators_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteHull.lean:144:0: 'FiniteHull.finite_hull_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteHull.lean:145:0: 'FiniteHull.noncollinear_hull_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteHull.lean:146:0: 'FiniteHull.ordinary_semiperimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3348/3356] Built FullClassification (14s)
+info: FullClassification.lean:52:0: 'FullClassification.sliced_eq_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FullClassification.lean:53:0: 'FullClassification.theorem_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FullClassification.lean:54:0: 'FullClassification.theorem_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3349/3356] Built HullSeriesFirst (16s)
+info: HullSeriesFirst.lean:160:0: 'HullSeriesFirst.width_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullSeriesFirst.lean:161:0: 'HullSeriesFirst.expected_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullSeriesFirst.lean:162:0: 'HullSeriesFirst.hull_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HullSeriesFirst.lean:163:0: 'HullSeriesFirst.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3350/3356] Built BoundaryFrontier (4.2s)
+info: BoundaryFrontier.lean:75:0: 'BoundaryFrontier.frontier_eq_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundaryFrontier.lean:76:0: 'BoundaryFrontier.noncollinear_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundaryFrontier.lean:77:0: 'BoundaryFrontier.ordinary_semiperimeter_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3351/3356] Built UniversalTargets (4.8s)
+info: UniversalTargets.lean:62:0: 'UniversalTargets.profile_target_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalTargets.lean:63:0: 'UniversalTargets.universal_target_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3352/3356] Built SmoothPaper (6.5s)
+info: SmoothPaper.lean:87:0: 'SmoothPaper.circle_moment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothPaper.lean:88:0: 'SmoothPaper.multiplier_half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothPaper.lean:89:0: 'SmoothPaper.smooth_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SmoothPaper.lean:90:0: 'SmoothPaper.all_source_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3353/3356] Built PaperResults (7.9s)
+warning: PaperResults.lean:70:95: unused variable `hM`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: PaperResults.lean:77:0: 'PaperResults.exact_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperResults.lean:78:0: 'PaperResults.circle_expected_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperResults.lean:79:0: 'PaperResults.circle_identity_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperResults.lean:80:0: 'PaperResults.paper_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperResults.lean:81:0: 'PaperResults.circle_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperResults.lean:82:0: 'PaperResults.circle_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3354/3356] Built BoundarySeries (12s)
+info: BoundarySeries.lean:151:0: 'BoundarySeries.ordinary_iff_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:152:0: 'BoundarySeries.ordinary_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:153:0: 'BoundarySeries.semiperimeter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:154:0: 'BoundarySeries.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:155:0: 'BoundarySeries.hull_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:156:0: 'BoundarySeries.theorem_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:157:0: 'BoundarySeries.universal_target_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:158:0: 'BoundarySeries.circle_identity_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:159:0: 'BoundarySeries.circle_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:160:0: 'BoundarySeries.exact_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:161:0: 'BoundarySeries.smooth_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BoundarySeries.lean:162:0: 'BoundarySeries.all_source_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3355/3356] Built CheckAll (36s)
+info: CheckAll.lean:57:0: 'FullClassification.theorem_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:58:0: 'UniversalTargets.universal_target_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:59:0: 'UniversalExistence.exists_unique_radial_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:60:0: 'ProfileUniqueness.target_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:61:0: 'ExplicitTargets.real_target_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:62:0: 'ExplicitTargets.imaginary_target_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:63:0: 'StrictCauchy.exact_semiperimeter_of_strict_convex_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:64:0: 'HullSeriesFirst.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:65:0: 'QuantileOptimal.W2sq_eq_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:66:0: 'PaperResults.circle_identity_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:67:0: 'PaperResults.circle_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:68:0: 'PaperResults.exact_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:69:0: 'SmoothPaper.all_source_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:70:0: 'SmoothPaper.smooth_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:71:0: 'AngularMoments.angular_odd_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:72:0: 'AngularMoments.angularD_zero_iff_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:73:0: 'PaperResults.paper_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:74:0: 'DiskParseval.odd_zeta_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:76:0: 'ExtremeFinite.minimal_generators_subset_of_hull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:77:0: 'ExtremeFinite.minimal_generators_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:78:0: 'ExtremeFinite.hull_card_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:79:0: 'ExtremeFinite.noncollinear_minimal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:80:0: 'ExtremeFinite.support_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:81:0: 'ExtremeFinite.support_line_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:82:0: 'ExtremeFinite.scalar_multiple_of_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:83:0: 'ExtremeFinite.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:84:0: 'ExtremeFinite.minimal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:85:0: 'ExtremeFinite.strict_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:86:0: 'SupportingNeighbor.cycle_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:87:0: 'SupportingNeighbor.local_min_support_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:88:0: 'SupportingNeighbor.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:89:0: 'SupportingNeighbor.outgoing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:90:0: 'SupportingNeighbor.incoming_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:91:0: 'SupportingNeighbor.no_reverse_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:92:0: 'SupportingNeighbor.successor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:93:0: 'CycleEdges.supporting_edge_subset_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:94:0: 'CycleEdges.det_segment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:95:0: 'CycleEdges.strict_supporting_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:96:0: 'CycleEdges.endpoint_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:97:0: 'CycleEdges.supporting_edges_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:98:0: 'FiniteCycle.strictCycle_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:99:0: 'FiniteCycle.exists_supporting_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:100:0: 'CycleHull.det_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:101:0: 'CycleHull.mem_hull_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:102:0: 'CycleHull.hull_eq_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:103:0: 'CycleFrontier.hull_eq_closedHalfplanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:104:0: 'CycleFrontier.frontier_eq_supportingFaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:105:0: 'CollinearHull.semiperimeter_segment_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:106:0: 'CollinearHull.semiperimeter_point_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:107:0: 'CollinearHull.hull_of_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:108:0: 'CollinearHull.degenerate_of_small_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:109:0: 'FiniteHull.minimal_generators_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:110:0: 'FiniteHull.finite_hull_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:111:0: 'FiniteHull.noncollinear_hull_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:112:0: 'FiniteHull.ordinary_semiperimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:113:0: 'BoundaryFrontier.frontier_eq_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:114:0: 'BoundaryFrontier.noncollinear_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:115:0: 'BoundaryFrontier.ordinary_semiperimeter_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:116:0: 'BoundarySeries.ordinary_iff_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:117:0: 'BoundarySeries.ordinary_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:118:0: 'BoundarySeries.semiperimeter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:119:0: 'BoundarySeries.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:120:0: 'BoundarySeries.hull_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:121:0: 'BoundarySeries.theorem_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:122:0: 'BoundarySeries.universal_target_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:123:0: 'BoundarySeries.circle_identity_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:124:0: 'BoundarySeries.circle_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:125:0: 'BoundarySeries.exact_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:126:0: 'BoundarySeries.smooth_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAll.lean:127:0: 'BoundarySeries.all_source_paper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3356 jobs).

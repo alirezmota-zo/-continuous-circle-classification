@@ -1,0 +1,13 @@
+work/V5LocalModules/ExtremeFinite.lean:34:55: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ExtremeFinite.minimal_generators_subset_of_hull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.minimal_generators_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.hull_card_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.noncollinear_minimal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.support_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.support_line_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.scalar_multiple_of_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.minimal_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtremeFinite.strict_support' depends on axioms: [propext, Classical.choice, Quot.sound]

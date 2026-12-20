@@ -1,0 +1,3 @@
+'CanonicalQuantile.monotone_profiles_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalQuantile.uniform_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalQuantile.neg_quantile_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

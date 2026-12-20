@@ -1,0 +1,3 @@
+'SmoothReduction.smooth_test_standardized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothReduction.raw_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothReduction.twoPoint_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
