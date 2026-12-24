@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this preprint, please cite the following."
+title: "The Continuous Circle Identity and Classification of Single-Evaluation Targets"
+authors:
+  - family-names: Motavalli
+    given-names: Ali Reza
+    orcid: "https://orcid.org/0009-0002-7640-125X"
+date-released: "2026-12-25"
+repository-code: "https://github.com/alirezmota-zo/-continuous-circle-classification"
+url: "https://github.com/alirezmota-zo/-continuous-circle-classification/blob/main/Continuous-Circle-Classification.pdf"
+keywords:
+  - random convex hull
+  - sliced Wasserstein distance
+  - spherical distributions
+  - quantile
+  - generating function
+  - arithmetic tensor geometry
+preferred-citation:
+  type: article
+  title: "The Continuous Circle Identity and Classification of Single-Evaluation Targets"
+  authors:
+    - family-names: Motavalli
+      given-names: Ali Reza
+      orcid: "https://orcid.org/0009-0002-7640-125X"
+  year: 2026
+  url: "https://github.com/alirezmota-zo/-continuous-circle-classification/blob/main/Continuous-Circle-Classification.pdf"
