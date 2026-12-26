@@ -1,7 +1,9 @@
 # The Continuous Circle Identity and Classification of Single-Evaluation Targets
 
+**Revision of 26 December 2026.** The byline, dedication and contribution statement have been standardized. The statements, assumptions and proof arguments are unchanged.
+
 **Ali Reza Motavalli** · Independent researcher · [ORCID 0009-0002-7640-125X](https://orcid.org/0009-0002-7640-125X)  
-Unrefereed preprint, revised 25 December 2026.
+Unrefereed preprint, revised 26 December 2026.
 
 - [Current manuscript (PDF)](Continuous-Circle-Classification.pdf)
 - [Complete source and reproducibility archive (ZIP)](Continuous-Circle-Classification-Proof-Bundle.zip)
@@ -23,7 +25,7 @@ remain available with the original source, verification receipts and
 historical PDF/archive. The revised archive includes five new Lean
 modules and a fresh nine-module strict/native replay with four inherited
 dependencies. The higher-dimensional analytic assembly is written,
-not claimed fully Lean-formalized. Historical priority is not established.
+not claimed fully Lean-formalized.
 
 Keywords: random convex hull, sliced Wasserstein distance, spherical
 distributions, quantile, generating function, arithmetic tensor geometry.
@@ -36,8 +38,13 @@ The original [v7 manuscript](Continuous-Circle-Classification-v7.pdf),
 Lean/, Paper/, Verification/, and audit files remain available unchanged.
 The original repository commit was 44894dd0c4135ef1f8c6c351bc6fc1fd76659494.
 
-The author contributed to problem selection, critical interrogation of
-intermediate arguments, and direction of solution strategies. OpenAI
+The author contributed to problem selection, critical interrogation of intermediate arguments, and the direction of solution strategies.
+
+**AI assistance.**  OpenAI
 ChatGPT and Codex assisted with mathematical development, formalization,
 computation and drafting; Google Gemini assisted with mathematical
 critique and refinement.
+
+## Revision record
+
+OpenAI Codex assisted with the citation review, editing and typesetting of this revision. The [revision record](REVISION-2026-12-26.md) distinguishes these edits from the earlier proof checks. The original contribution disclosures remain in the manuscripts.
